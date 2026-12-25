@@ -28,22 +28,4 @@ For this project, we will be classifying each forest's Forest Type `FT` using fo
 * `PP` - Pitch-Pine
 * `PS` - Pitch Pine-Scrub Oak
 * `PD` - Dwarf Pine Plain
-
-### Workflow:
-1. Preprocessing:
-   1. Setup
-   2. Exploratory Data Analysis
-   3. Train-test and Cross-validation split
-   4. Standardization (k different times)
-
-2. Methods:
-   1. Logistic Regression Model
-   2. Classification Tree
-   3. Random Forests
-   4. K-nearest Neighbors
-
-3. Workflow for each method:
-   1. For each of the k folds, train a new candidate model on each different combination of hyperparameters
-   2. Average out the k models' performance for each unique hyperparameter combination
-   3. Identify the best hyperparameters, then retrain the entire training set using said hyperparameters to produce a final model for each method
    4. Evaluate final model on the test set
