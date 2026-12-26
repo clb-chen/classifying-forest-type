@@ -12,5 +12,3 @@ def tuned(base, X_train, y_train, cv, param_grid):
     # print(grid_search.best_params_)
     model = grid_search.best_estimator_
     return model
-
-
