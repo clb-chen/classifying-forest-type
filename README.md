@@ -1,5 +1,5 @@
 # Classifying Forest Types
-This project classifies each forest's forest type using four different classification methods: multinomial logistic regression, classification tree, random forests, and K Nearest Neighbors.
+This project classifies each forest's forest type using four different classification methods: multinomial logistic regression, classification decision tree, random forest, and K Nearest Neighbors.
 
 This project uses data from:
 > Lumbsden-Pinto, J., Green, T., Schwager, K., & Dovčiak, M. (2026). Plot-level understory vegetation and fire-history data from the Long Island Central Pine Barrens [Dataset]. In Environmental Research: Ecology. Zenodo. Drivers of Understory Vegetation Structure in a Fire Supressed Ecosystem, Baltimore, MD, USA. https://doi.org/10.5281/zenodo.20822249
