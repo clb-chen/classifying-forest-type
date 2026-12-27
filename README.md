@@ -38,6 +38,7 @@ This projects uses the four classification methods
 and at least two models (default and tuned) for each method. Hyperparameter tuning for each method used grid search.
 
 ## 2. Structure
+```
 ├── Notebooks with Comments                        # Explained workflows
 ├── Plots                                          # Visualizations created by evaluate.py. (DO NOT DOWNLOAD FILES INSIDE) 
 │   ├── Comparisons                                # Bar plots ranking the nine models by F1 score, test accuracy, annd training accuracy     
@@ -49,6 +50,7 @@ and at least two models (default and tuned) for each method. Hyperparameter tuni
 │   └── trees.py                                   # Common file used for both decision tree and random forest methods
 ├── util                                           # Importing data, EDA, preprocessing, model-fitting, evaluation                      
 └── README.py
+```
 
 ## 3. Instructions
 In the same folder,
