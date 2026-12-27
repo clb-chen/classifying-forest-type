@@ -29,7 +29,37 @@ For this project, we will be classifying each forest's Forest Type `FT` using fo
 * `PP` - Pitch-Pine
 * `PS` - Pitch Pine-Scrub Oak
 * `PD` - Dwarf Pine Plain
+This projects uses the four classification methods
+1. Multinomial Logistic Regression
+2. Classification Decision Tree
+3. Random Forest
+4. K-Nearest Neighbor Algorithm
 
-## 2. Instructions
+and at least two models (default and tuned) for each method. Hyperparameter tuning for each method used grid search.
 
-## 3. Results
+## 2. Structure
+├── Notebooks with Comments                        # Explained workflows
+├── Plots                                          # Visualizations created by evaluate.py. (DO NOT DOWNLOAD FILES INSIDE) 
+│   ├── Comparisons                                # Bar plots ranking the nine models by F1 score, test accuracy, annd training accuracy     
+│   ├── Confusion Matrices                         # Confusion Matrix Plots for each of the nine models:
+│   ├── EDA                                        # Distribution of Forest Type
+├── classification_methods                         # Model-fitting and tuning for each method, (DOWNLOAD REQUIRED)
+│   ├── knn.py                                                    
+│   ├── multinomial_logistic_regression.py
+│   └── trees.py                                   # Common file used for both decision tree and random forest methods
+├── util                                           # Importing data, EDA, preprocessing, model-fitting, evaluation                      
+└── README.py
+
+## 3. Instructions
+In the same folder,
+1. Download folders `util` and `classification_methods`.
+2. Create an empty `Plots` folders with subfolders `Comparisons`, `Confusion Matrices`, and `EDA`. This will be the locations to save visualizations to.
+3. Create an empty `data` folder and download the original dataset as `LIPCB_Understory_Dataset_v1.csv`. The dataset is purposefully not reproduced here.
+4. Execute the file `evaluate` within the `util` folder.
+
+## 4. Results Summary
+EDA demonstrated that the forest type classes were imbalanced as there were only three observations with the type `PD`. This motivated selecting F1 Score as the scoring criteria for grid search hyperparameter tuning. After fitting all models, the  `Decision Tree - Default` model had the highest test F1_score and accuracy at 0.7045 and 0.6190 respectively.
+
+On the other hand, all three multinomial logistic regression models had worst test performance than the trees, forests, and nearest-neighbor methods. This is likely evidence of logistic regression underfitting and not being flexible enough to capture intricate patterns in the data.
+
+Many of the default models had extremely high training accuracies, which suggests extreme overfitting due to training unable to discover conclusive patterns using the small dataset. This was then addressed by hyperparameter tuning.
