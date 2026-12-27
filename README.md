@@ -1,4 +1,5 @@
 # Classifying Forest Types
+## 1. Introduction
 This project classifies each forest's forest type using four different classification methods: multinomial logistic regression, classification decision tree, random forest, and K Nearest Neighbors.
 
 This project uses data from:
@@ -28,4 +29,7 @@ For this project, we will be classifying each forest's Forest Type `FT` using fo
 * `PP` - Pitch-Pine
 * `PS` - Pitch Pine-Scrub Oak
 * `PD` - Dwarf Pine Plain
-   4. Evaluate final model on the test set
+
+## 2. Instructions
+
+## 3. Results
